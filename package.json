@@ -1,9 +1,9 @@
 {
   "name": "pandao-reconcile",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "private": true,
   "description": "清洗重复行，匹配两份表格并导出差异。",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "test": "node --test tests/*.test.cjs"
   }
