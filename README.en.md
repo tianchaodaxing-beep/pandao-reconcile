@@ -8,6 +8,14 @@ Runs locally in your browser. No account or paid API is required. Demo data is f
 
 [Open online](https://tianchaodaxing-beep.github.io/pandao-reconcile/?lang=en) · [Download](https://github.com/tianchaodaxing-beep/pandao-reconcile/releases/latest) · [All projects](https://github.com/tianchaodaxing-beep/pandao-open-tools)
 
+
+## What's new in 1.1.0
+
+- Fixes amounts with currency symbols being treated as invalid: `₩1,200`, `$29.90`, `¥88.50` and `(300.25)` now parse, while the default mode keeps the original strict behaviour.
+- Adds optional aggregation of split rows by match value, so several lines of one order are summed before comparison.
+- Adds Chinese, English and Korean amount-header detection, status filters, one-click “Export exceptions only” and a copyable reconciliation summary.
+- Match columns can be removed one by one; adds three cross-market presets with one-step undo, the bright porcelain flagship interface, and an auto-hiding “Demo data” badge.
+
 ## Getting started
 
 Download and extract the ZIP, then open `index.html`. On Windows you can double-click `Start-tool.cmd`. Keep the entire extracted folder together. Click **English** in the header; use the same button to return to Chinese. Language selection preserves current inputs. Use `?lang=en` for a direct English page.
